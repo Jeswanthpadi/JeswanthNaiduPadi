@@ -19,3 +19,8 @@
   .profile-card{transform:translateY(-8px)}
   .panel-two{bottom:29%;left:-6%}
 }
+
+/* Keep the floating location card clear of the main portrait and background text. */
+.panel-two{bottom:36%;left:-5%}
+@media(max-width:720px){.panel-two{bottom:31%;left:-7%}}
+@media(max-width:420px){.panel-two{bottom:29%;left:-6%}}
